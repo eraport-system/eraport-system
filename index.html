@@ -471,7 +471,6 @@ select.addEventListener('change', function(){
         className.textContent = 'Kelas ' + this.value;
         loginBtn.href = loginLinks[this.value];
         searchBox.classList.add('hide');
-        placeholder.style.display = 'none';
         setTimeout(() => {
             result.classList.add('show');
         }, 300);
@@ -484,7 +483,6 @@ closeCard.addEventListener('click', function(){
     result.classList.remove('show');
     setTimeout(() => {
         searchBox.classList.remove('hide');
-        placeholder.style.display = 'block';
         select.value = '';
 
     }, 200);
